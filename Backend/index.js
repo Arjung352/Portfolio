@@ -53,11 +53,11 @@ app.get("/resume", (req, res) => {
   const filePath = path.join(
     __dirname,
     "public",
-    "Arjun Gupta-FullStack Developer.pdf",
+    "Arjun_Gupta_Software_Engineer.pdf",
   );
   res.setHeader(
     "Content-Disposition",
-    'attachment; filename="Arjun_Gupta_Full_Stack_Developer_Resume.pdf"',
+    'attachment; filename="Arjun_Gupta_Software_Engineer_Resume.pdf"',
   );
   res.sendFile(filePath, (err) => {
     if (err) {
