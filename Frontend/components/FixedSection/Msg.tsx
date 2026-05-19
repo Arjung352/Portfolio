@@ -7,7 +7,6 @@ import toast, { Toaster } from "react-hot-toast";
 import axios from "axios";
 
 const Msg = ({ currState, setState }: MsgProps) => {
-  // ✅ Hooks MUST be inside component
   const {
     register,
     handleSubmit,
@@ -17,7 +16,6 @@ const Msg = ({ currState, setState }: MsgProps) => {
     resolver: zodResolver(messageSchema),
   });
 
-  // 🔒 Disable scroll
   useEffect(() => {
     document.body.style.overflow = currState ? "hidden" : "auto";
     return () => {
@@ -25,7 +23,6 @@ const Msg = ({ currState, setState }: MsgProps) => {
     };
   }, [currState]);
 
-  // ✅ Submit handler
   const onSubmit = async (data: MessageFormData) => {
     try {
       await axios.post(

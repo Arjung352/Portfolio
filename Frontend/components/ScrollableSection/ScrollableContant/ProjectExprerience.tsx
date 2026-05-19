@@ -51,6 +51,32 @@ function ProjectExprerience() {
         "Secured user data with JWT authentication, ensuring private access to personal link history and analytics dashboards.",
       ],
     },
+    FinTrack: {
+      title: "FinTrack – Financial Management REST API",
+      type: "Financial Management REST API",
+      url: "https://fintrack-api-1-i2fi.onrender.com/api-docs/",
+      image:
+        "https://res.cloudinary.com/dzrjja888/image/upload/v1779213076/fintrack-api-1-i2fi.onrender.com_api-docs__rn0x3s.png",
+      skills: [
+        "JavaScript",
+        "Express.js",
+        "PostgreSQL (Supabase)",
+        "JWT Authentication",
+        "Role-Based Access Control (RBAC)",
+        "Prisma ORM",
+        "Zod Validation",
+        "Data Analytics",
+        "Swagger Documentation",
+        "Rate Limiting",
+      ],
+      details: [
+        "Built a secure REST API using Node.js, Express, and PostgreSQL (Supabase)",
+        "Implemented JWT authentication and role-based access control (VIEWER, ANALYST, ADMIN)",
+        "Designed financial records system with filtering, soft deletes, and role-based restrictions",
+        "Integrated Prisma ORM and Zod validation for efficient, type-safe data handling",
+        "Applied rate limiting and Swagger documentation to enhance API security and usability",
+      ],
+    },
 
     dotBlog: {
       title: "DotBlog – Blogging Platform",
