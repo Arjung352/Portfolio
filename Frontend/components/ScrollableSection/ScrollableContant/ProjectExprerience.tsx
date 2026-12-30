@@ -1,5 +1,32 @@
 function ProjectExprerience() {
   const projects = {
+    codeCanvas: {
+      title: "Code Canvas – Real-Time Collaborative IDE",
+      type: "Real-Time Collaborative IDE",
+      url: "https://code-canva-six.vercel.app",
+      image:
+        "https://res.cloudinary.com/dmxlqw5ix/image/upload/v1798632402/code-canva-six.vercel.app__1.png",
+      skills: [
+        "Next.js",
+        "TypeScript",
+        "Monaco Editor",
+        "Yjs",
+        "WebSockets",
+        "Clerk",
+        "PostgreSQL",
+        "Prisma ORM",
+        "Socket.IO",
+        "Tailwind CSS",
+        "Shadcn UI",
+      ],
+      details: [
+        "Built a collaborative coding platform with Next.js, TypeScript, Monaco Editor, and Yjs over WebSockets, enabling synchronized multi-user editing.",
+        "Implemented team workspaces with Clerk authentication and role-based permissions for project creation and member invitations.",
+        "Designed PostgreSQL and Prisma ORM data models for users, teams, projects, and collaborative code documents.",
+        "Integrated Socket.IO for real-time events and built a responsive UI using Tailwind CSS and Shadcn UI.",
+      ],
+    },
+
     tasteBudsTreat: {
       title: "Taste Buds Treat – E-commerce Web Application",
       type: "E-commerce Web Application",
@@ -128,62 +155,63 @@ function ProjectExprerience() {
                     src={project.image}
                   />
                 </div>
+                <div className="md:w-2/3 flex flex-col justify-between">
+                  {/* Content */}
+                  <div className="md:w-2/3">
+                    <h3 className="text-2xl font-semibold mb-3 text-gray-100">
+                      {project.title}
+                    </h3>
 
-                {/* Content */}
-                <div className="md:w-2/3">
-                  <h3 className="text-2xl font-semibold mb-3 text-gray-100">
-                    {project.title}
-                  </h3>
+                    {/* Details */}
+                    <ul className="space-y-2 text-gray-300 mb-4">
+                      {project.details.map((detail, i) => (
+                        <li key={i} className="flex items-start">
+                          <span className="mr-2 mt-1.5 text-gray-500">•</span>
+                          <span>{detail}</span>
+                        </li>
+                      ))}
+                    </ul>
 
-                  {/* Details */}
-                  <ul className="space-y-2 text-gray-300 mb-4">
-                    {project.details.map((detail, i) => (
-                      <li key={i} className="flex items-start">
-                        <span className="mr-2 mt-1.5 text-gray-500">•</span>
-                        <span>{detail}</span>
-                      </li>
-                    ))}
-                  </ul>
+                    {/* Skills */}
+                    <div className="flex flex-wrap gap-2">
+                      {project.skills.map((skill, i) => (
+                        <span
+                          key={i}
+                          className="inline-block px-3 py-1.5 text-xs font-medium rounded-full bg-green-500/20 text-green-400"
+                        >
+                          {skill}
+                        </span>
+                      ))}
+                    </div>
 
-                  {/* Skills */}
-                  <div className="flex flex-wrap gap-2">
-                    {project.skills.map((skill, i) => (
-                      <span
-                        key={i}
-                        className="inline-block px-3 py-1.5 text-xs font-medium rounded-full bg-green-500/20 text-green-400"
+                    {/* Link */}
+                    <div className="flex space-x-4 mt-4">
+                      <a
+                        href={project.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center font-semibold text-gray-300 hover:text-white transition-colors mx-3"
                       >
-                        {skill}
-                      </span>
-                    ))}
-                  </div>
-
-                  {/* Link */}
-                  <div className="flex space-x-4 mt-4">
-                    <a
-                      href={project.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center font-semibold text-gray-300 hover:text-white transition-colors mx-3"
-                    >
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="20"
-                        height="20"
-                        fill="currentColor"
-                        className="bi bi-box-arrow-up-right mr-2"
-                        viewBox="0 0 16 16"
-                      >
-                        <path
-                          fillRule="evenodd"
-                          d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"
-                        />
-                        <path
-                          fillRule="evenodd"
-                          d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"
-                        />
-                      </svg>
-                      Live Demo
-                    </a>
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="20"
+                          height="20"
+                          fill="currentColor"
+                          className="bi bi-box-arrow-up-right mr-2"
+                          viewBox="0 0 16 16"
+                        >
+                          <path
+                            fillRule="evenodd"
+                            d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5"
+                          />
+                          <path
+                            fillRule="evenodd"
+                            d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z"
+                          />
+                        </svg>
+                        Live Demo
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>

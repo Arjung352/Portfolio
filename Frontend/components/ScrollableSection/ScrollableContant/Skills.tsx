@@ -2,11 +2,14 @@ import React from "react";
 
 function Skills() {
   const categoryColors = {
-    languages: "bg-blue-500/20 text-blue-400",
     frontend: "bg-green-500/20 text-green-400",
     backend: "bg-purple-500/20 text-purple-400",
-    database: "bg-red-500/20 text-red-400",
-    toolsAndPlatforms: "bg-yellow-500/20 text-yellow-400",
+    databasesAndOrm: "bg-red-500/20 text-red-400",
+    realTimeSystems: "bg-cyan-500/20 text-cyan-400",
+    authenticationAndSecurity: "bg-orange-500/20 text-orange-400",
+    cloudAndDevops: "bg-blue-500/20 text-blue-400",
+    testingAndTools: "bg-yellow-500/20 text-yellow-400",
+    csFundamentals: "bg-pink-500/20 text-pink-400",
   } as const;
 
   const skills = {
@@ -15,35 +18,61 @@ function Skills() {
     frontend: [
       "React.js",
       "Next.js",
-      "JavaScript (ES6+)",
       "TypeScript",
-      "Redux",
-      "React Router",
+      "JavaScript (ES6+)",
+      "Redux Toolkit",
       "Tailwind CSS",
-      "Material UI",
+      "Shadcn UI",
+      "Monaco Editor",
     ],
 
     backend: [
       "Node.js",
       "Express.js",
       "REST APIs",
-      "JWT Authentication",
-      "Clerk Authentication",
-      "Razorpay",
-      "Nodemailer",
+      "Socket.IO",
+      "WebSockets",
     ],
 
-    database: ["MongoDB", "MySQL", "Postgres"],
+    databasesAndOrm: ["PostgreSQL", "MongoDB", "Redis", "Prisma ORM"],
 
-    toolsAndPlatforms: [
+    realTimeSystems: [
+      "Yjs",
+      "WebSocket Communication",
+      "Real-Time Collaborative Editing",
+    ],
+
+    authenticationAndSecurity: [
+      "Clerk",
+      "JWT",
+      "RBAC",
+      "bcrypt",
+      "Helmet",
+      "Rate Limiting",
+    ],
+
+    cloudAndDevops: [
+      "Docker",
+      "AWS (S3, EC2, Lambda – Basic)",
+      "Linux",
+      "Vagrant",
+    ],
+
+    testingAndTools: [
+      "Jest",
+      "Postman",
       "Git",
       "GitHub",
-      "Postman",
+      "Swagger",
       "Vercel",
       "Netlify",
-      "Linux",
-      "Bash Scripting",
-      "Linux Permissions",
+    ],
+
+    csFundamentals: [
+      "Data Structures & Algorithms",
+      "DBMS",
+      "Operating Systems",
+      "Computer Networks",
     ],
   };
 
