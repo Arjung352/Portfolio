@@ -53,7 +53,7 @@ app.get("/resume", (req, res) => {
   const filePath = path.join(
     __dirname,
     "public",
-    "Arjun_Gupta_Software_Engineer.pdf",
+    "Arjun_Gupta_Software_Engineer_Resume.pdf",
   );
   res.setHeader(
     "Content-Disposition",
